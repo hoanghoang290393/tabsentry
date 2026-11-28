@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://tabsentry.macappkit.com/</loc><lastmod>2026-11-28</lastmod></url>
-<url><loc>https://tabsentry.macappkit.com/privacy.html</loc><lastmod>2026-11-28</lastmod></url>
-<url><loc>https://tabsentry.macappkit.com/guides/restore-tabs-after-chrome-crash.html</loc><lastmod>2026-11-28</lastmod></url>
-<url><loc>https://tabsentry.macappkit.com/guides/chrome-tab-groups-disappeared.html</loc><lastmod>2026-11-28</lastmod></url>
-<url><loc>https://tabsentry.macappkit.com/guides/reopen-closed-window-chrome.html</loc><lastmod>2026-11-28</lastmod></url>
+<url><loc>https://tabsentry.macappkit.com/privacy</loc><lastmod>2026-11-28</lastmod></url>
+<url><loc>https://tabsentry.macappkit.com/guides/restore-tabs-after-chrome-crash</loc><lastmod>2026-11-28</lastmod></url>
+<url><loc>https://tabsentry.macappkit.com/guides/chrome-tab-groups-disappeared</loc><lastmod>2026-11-28</lastmod></url>
+<url><loc>https://tabsentry.macappkit.com/guides/reopen-closed-window-chrome</loc><lastmod>2026-11-28</lastmod></url>
 </urlset>
