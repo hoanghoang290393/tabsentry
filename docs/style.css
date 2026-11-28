@@ -19,3 +19,4 @@ details{background:var(--card);border:1px solid var(--line);border-radius:14px;p
 footer{padding:40px 0 60px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 .price{font:800 44px/1 ui-monospace,Menlo,monospace}
 @media (max-width:860px){.hero,.grid3{grid-template-columns:1fr}td:nth-child(n+2){width:auto}}
+@media (max-width:420px){nav a{margin-left:8px;font-size:14px}nav a[href='#how']{display:none}table{font-size:14px}th,td{padding-left:6px;padding-right:6px}}
